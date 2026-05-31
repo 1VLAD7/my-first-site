@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>А.С. Пушкин - Контакты</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- ========== ШАПКА С FLEXBOX ========== -->
+        <header class="flex-header">
+            <div class="logo-container">
+                <i class="fas fa-feather-alt logo-icon"></i>
+                <h1>Александр Пушкин</h1>
+            </div>
+            
+            <nav>
+                <ul class="flex-nav">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                    <li><a href="gallery.html"><i class="fas fa-images"></i> Галерея</a></li>
+                    <li><a href="contacts.html" class="active"><i class="fas fa-envelope"></i> Контакты</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <h2><i class="fas fa-envelope-open-text"></i> Контакты</h2>
+            
+            <!-- ===== FLEXBOX ДЛЯ КАРТОЧКИ И ФОРМЫ ===== -->
+            <div class="contacts-flex">
+                <!-- Левая колонка: Информационная карточка (flex: 1) -->
+                <div class="info-card" style="flex: 1;">
+                    <div class="avatar">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <h3>Горюнов Владислав Алексеевич</h3>
+                    <p class="specialization"><i class="fas fa-graduation-cap"></i> Студент 1 курса</p>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Адрес</h4>
+                            <p>г. Москва, Россия</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>ivanov.pushkin@edu.ru</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>График работы</h4>
+                            <p>Пн-Пт: 10:00 - 19:00</p>
+                        </div>
+                    </div>
+                    
+                    <h4 style="margin: 20px 0 15px;"><i class="fas fa-share-alt"></i> Социальные сети</h4>
+                    <div class="social-flex">
+                        <a href="#" class="social-icon"><i class="fab fa-vk"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Правая колонка: Форма (flex: 2) -->
+                <div class="form-card" style="flex: 2;">
+                    <h3><i class="fas fa-paper-plane"></i> Написать сообщение</h3>
+                    
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label><i class="fas fa-user"></i> Ваше имя <span class="required-star">*</span></label>
+                            <input type="text" id="name" placeholder="Иван Петров" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label><i class="fas fa-at"></i> Email <span class="required-star">*</span></label>
+                            <input type="email" id="email" placeholder="example@mail.ru" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label><i class="fas fa-tag"></i> Тема сообщения</label>
+                            <select id="subject">
+                                <option>Вопрос по биографии</option>
+                                <option>Предложение для галереи</option>
+                                <option>Сотрудничество</option>
+                                <option>Другое</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label><i class="fas fa-comment"></i> Сообщение <span class="required-star">*</span></label>
+                            <textarea id="message" rows="5" placeholder="Введите текст сообщения..." required></textarea>
+                        </div>
+                        
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="consent" required>
+                            <label for="consent">Я согласен на обработку персональных данных</label>
+                        </div>
+                        
+                        <button type="button" class="submit-btn" onclick="submitForm()">
+                            <i class="fas fa-paper-plane"></i> Отправить
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- FAQ секция с Flexbox -->
+            <section style="margin-top: 40px;">
+                <h2><i class="fas fa-question-circle"></i> Часто задаваемые вопросы</h2>
+                <div class="faq-flex">
+                    <div class="faq-item">
+                        <h4><i class="fas fa-clock"></i> Как быстро отвечаете?</h4>
+                        <p>В течение 24 часов</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4><i class="fas fa-copy"></i> Можно использовать материалы?</h4>
+                        <p>Да, с указанием источника</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4><i class="fas fa-image"></i> Как добавить фото?</h4>
+                        <p>Напишите с темой "Для галереи"</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4><i class="fas fa-graduation-cap"></i> Это официальный сайт?</h4>
+                        <p>Нет, это учебный проект</p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Инструкция в Flex -->
+            <div class="instruction-flex">
+                <h3><i class="fas fa-info-circle"></i> Как связаться</h3>
+                <div class="steps-flex">
+                    <div class="step">
+                        <span class="step-number">1</span>
+                        <h4>Заполните форму</h4>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">2</span>
+                        <h4>Напишите вопрос</h4>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">3</span>
+                        <h4>Подтвердите согласие</h4>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">4</span>
+                        <h4>Отправьте</h4>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <!-- ========== ПОДВАЛ ========== -->
+        <footer class="flex-footer">
+            <div class="footer-column">
+                <h4><i class="fas fa-feather-alt"></i> О проекте</h4>
+                <p>Учебный сайт об А.С. Пушкине.</p>
+            </div>
+            <div class="footer-column">
+                <h4><i class="fas fa-user-graduate"></i> Автор</h4>
+                <p>Горюнов В.А.</p>
+            </div>
+            <div class="footer-column">
+                <h4><i class="fas fa-link"></i> Навигация</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="gallery.html">Галерея</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4><i class="fas fa-envelope"></i> Email</h4>
+                <p>ivanov@edu.ru</p>
+            </div>
+        </footer>
+        
+        <div class="copyright">
+            <p>© Горюнов В.А., 2026 |Контакты </p>
+        </div>
+    </div>
+    
+    <!-- Модальное окно -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <i class="fas fa-check-circle"></i>
+            <h3>Сообщение отправлено!</h3>
+            <p>Спасибо! Я отвечу вам в ближайшее время.</p>
+            <button onclick="closeModal()">Хорошо</button>
+        </div>
+    </div>
+    
+    <button id="scrollTop" onclick="scrollToTop()"><i class="fas fa-arrow-up"></i></button>
+    
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>А.С. Пушкин - Главная</title>
+    <!-- Подключаем шрифты и иконки -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- ========== ШАПКА С FLEXBOX ========== -->
+        <header class="flex-header">
+            <div class="logo-container">
+                <i class="fas fa-feather-alt logo-icon"></i>
+                <h1>Александр Пушкин</h1>
+            </div>
+            
+            <!-- Навигация с Flexbox -->
+            <nav>
+                <ul class="flex-nav">
+                    <li><a href="index.html" class="active"><i class="fas fa-home"></i> Главная</a></li>
+                    <li><a href="gallery.html"><i class="fas fa-images"></i> Галерея</a></li>
+                    <li><a href="contacts.html"><i class="fas fa-envelope"></i> Контакты</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- ========== ОСНОВНОЙ КОНТЕНТ ========== -->
+        <main>
+            <!-- Цитата -->
+            <div class="quote-block">
+                <i class="fas fa-quote-left"></i>
+                <p>Я памятник себе воздвиг нерукотворный,<br>К нему не зарастёт народная тропа...</p>
+                <i class="fas fa-quote-right"></i>
+                <cite>— А.С. Пушкин, 1836</cite>
+            </div>
+
+            <!-- О сайте -->
+            <section>
+                <h2><i class="fas fa-info-circle"></i> О сайте</h2>
+                <p>Этот сайт посвящён жизни и творчеству великого русского поэта Александра Сергеевича Пушкина. Здесь вы найдёте биографию, произведения, галерею изображений и форму обратной связи.</p>
+            </section>
+
+            <!-- Биография в две колонки с Flexbox -->
+            <section>
+                <h2><i class="fas fa-history"></i> Биография</h2>
+                <div class="bio-flex">
+                    <div class="bio-column">
+                        <h3><i class="fas fa-calendar-alt"></i> Основные даты</h3>
+                        <ul>
+                            <li><strong>1799</strong> — Родился в Москве</li>
+                            <li><strong>1811-1817</strong> — Царскосельский лицей</li>
+                            <li><strong>1820</strong> — Поэма "Руслан и Людмила"</li>
+                            <li><strong>1823-1831</strong> — "Евгений Онегин"</li>
+                            <li><strong>1831</strong> — Женитьба на Н. Гончаровой</li>
+                            <li><strong>1837</strong> — Дуэль с Дантесом</li>
+                        </ul>
+                    </div>
+                    <div class="bio-column">
+                        <h3><i class="fas fa-star"></i> Интересные факты</h3>
+                        <ul>
+                            <li>Знал 7 иностранных языков</li>
+                            <li>Написал 7 сказок</li>
+                            <li>Был страстным шахматистом</li>
+                            <li>Оставил более 800 стихов</li>
+                            <li>Рисовал на полях рукописей</li>
+                            <li>Рост 166-167 см</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Произведения в Flex-контейнере -->
+            <section>
+                <h2><i class="fas fa-book"></i> Известные произведения</h2>
+                <div class="works-flex">
+                    <div class="work-item">
+                        <i class="fas fa-file-poetry"></i>
+                        <h3>Евгений Онегин</h3>
+                        <p>Роман в стихах</p>
+                    </div>
+                    <div class="work-item">
+                        <i class="fas fa-theater-masks"></i>
+                        <h3>Борис Годунов</h3>
+                        <p>Трагедия</p>
+                    </div>
+                    <div class="work-item">
+                        <i class="fas fa-fairy"></i>
+                        <h3>Сказка о царе Салтане</h3>
+                        <p>Сказка в стихах</p>
+                    </div>
+                    <div class="work-item">
+                        <i class="fas fa-tale"></i>
+                        <h3>Повести Белкина</h3>
+                        <p>Цикл повестей</p>
+                    </div>
+                    <div class="work-item">
+                        <i class="fas fa-dragon"></i>
+                        <h3>Руслан и Людмила</h3>
+                        <p>Поэма</p>
+                    </div>
+                    <div class="work-item">
+                        <i class="fas fa-mask"></i>
+                        <h3>Капитанская дочка</h3>
+                        <p>Повесть</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Стихотворения в Flex -->
+            <section>
+                <h2><i class="fas fa-list-ol"></i> Популярные стихотворения</h2>
+                <div class="poems-flex">
+                    <span class="poem-tag">Я помню чудное мгновенье</span>
+                    <span class="poem-tag">Пророк</span>
+                    <span class="poem-tag">Зимнее утро</span>
+                    <span class="poem-tag">Анчар</span>
+                    <span class="poem-tag">Осень</span>
+                    <span class="poem-tag">К Чаадаеву</span>
+                    <span class="poem-tag">Бесы</span>
+                    <span class="poem-tag">Памятник</span>
+                </div>
+            </section>
+        </main>
+
+        <!-- ========== ПОДВАЛ С FLEXBOX ========== -->
+        <footer class="flex-footer">
+            <div class="footer-column">
+                <h4><i class="fas fa-feather-alt"></i> О проекте</h4>
+                <p>Учебный сайт об А.С. Пушкине.</p>
+            </div>
+            <div class="footer-column">
+                <h4><i class="fas fa-user-graduate"></i> Автор</h4>
+                <p>Горюнов В.А., студент 1 курса</p>
+                <p><i class="fas fa-envelope"></i> ivanov@edu.ru</p>
+            </div>
+            <div class="footer-column">
+                <h4><i class="fas fa-link"></i> Навигация</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="gallery.html">Галерея</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4><i class="fas fa-code"></i> Технологии</h4>
+                <p>HTML, CSS (Flexbox)</p>
+                <p>JavaScript</p>
+            </div>
+        </footer>
+        
+        <div class="copyright">
+            <p>© Горюнов В.А. 2026</p>
+        </div>
+    </div>
+    
+    <!-- Кнопка "Наверх" -->
+    <button id="scrollTop" onclick="scrollToTop()"><i class="fas fa-arrow-up"></i></button>
+    
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>А.С. Пушкин - Галерея</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- ========== ШАПКА С FLEXBOX ========== -->
+        <header class="flex-header">
+            <div class="logo-container">
+                <i class="fas fa-feather-alt logo-icon"></i>
+                <h1>Александр Пушкин</h1>
+            </div>
+            
+            <nav>
+                <ul class="flex-nav">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                    <li><a href="gallery.html" class="active"><i class="fas fa-images"></i> Галерея</a></li>
+                    <li><a href="contacts.html"><i class="fas fa-envelope"></i> Контакты</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <h2><i class="fas fa-images"></i> Галерея изображений</h2>
+            
+            <!-- Статистика в Flex -->
+            <div class="stats-flex">
+                <div class="stat-box">
+                    <i class="fas fa-image"></i>
+                    <span>Всего фото: <strong id="photo-count">9</strong></span>
+                </div>
+                <div class="stat-box">
+                    <i class="fas fa-heart"></i>
+                    <span>Всего лайков: <strong id="total-likes">0</strong></span>
+                </div>
+            </div>
+            
+            <!-- Фильтры в Flex -->
+            <div class="filters-flex">
+                <button class="filter-btn active" onclick="filterGallery('all')">Все</button>
+                <button class="filter-btn" onclick="filterGallery('portrait')">Портреты</button>
+                <button class="filter-btn" onclick="filterGallery('family')">Семья</button>
+                <button class="filter-btn" onclick="filterGallery('places')">Места</button>
+                <button class="filter-btn" onclick="filterGallery('legacy')">Наследие</button>
+            </div>
+            
+            <!-- ===== ГАЛЕРЕЯ С FLEXBOX ===== -->
+            <div class="gallery-flex" id="gallery-container">
+                <!-- Карточка 1 -->
+                <div class="gallery-card" data-category="portrait">
+                    <img src="images/pushkin1.jpg" alt="Портрет Пушкина">
+                    <div class="card-info">
+                        <h3>Портрет Пушкина</h3>
+                        <p>О. Кипренский, 1827</p>
+                        <button class="like-btn" onclick="likeButton(this)">
+                            <i class="far fa-heart"></i> <span class="like-count">0</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Карточка 2 -->
+                <div class="gallery-card" data-category="portrait">
+                    <img src="images/pushkin2.jpg" alt="Пушкин в детстве">
+                    <div class="card-info">
+                        <h3>Пушкин в детстве</h3>
+                        <p>Неизвестный художник</p>
+                        <button class="like-btn" onclick="likeButton(this)">
+                            <i class="far fa-heart"></i> <span class="like-count">0</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Карточка 3 -->
+                <div class="gallery-card" data-category="family">
+                    <img src="images/pushkin3.jpg" alt="Наталья Гончарова">
+                    <div class="card-info">
+                        <h3>Наталья Гончарова</h3>
+                        <p>Жена поэта</p>
+                        <button class="like-btn" onclick="likeButton(this)">
+                            <i class="far fa-heart"></i> <span class="like-count">0</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Карточка 4 -->
+                <div class="gallery-card" data-category="places">
+                    <img src="images/pushkin4.jpg" alt="Михайловское">
+                    <div class="card-info">
+                        <h3>Михайловское</h3>
+                        <p>Имение матери</p>
+                        <button class="like-btn" onclick="likeButton(this)">
+                            <i class="far fa-heart"></i> <span class="like-count">0</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Карточка 5 -->
+                <div class="gallery-card" data-category="legacy">
+                    <img src="images/pushkin5.jpg" alt="Дуэль Пушкина">
+                    <div class="card-info">
+                        <h3>Последняя дуэль</h3>
+                        <p>1837 год</p>
+                        <button class="like-btn" onclick="likeButton(this)">
+                            <i class="far fa-heart"></i> <span class="like-count">0</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Карточка 6 -->
+                <div class="gallery-card" data-category="legacy">
+                    <img src="images/pushkin6.jpg" alt="Памятник Пушкину">
+                    <div class="card-info">
+                        <h3>Памятник в Москве</h3>
+                        <p>А. Опекушин, 1880</p>
+                        <button class="like-btn" onclick="likeButton(this)">
+                            <i class="far fa-heart"></i> <span class="like-count">0</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Карточка 7 -->
+                <div class="gallery-card" data-category="places">
+                    <img src="images/pushkin7.jpg" alt="Болдино">
+                    <div class="card-info">
+                        <h3>Болдино</h3>
+                        <p>Болдинская осень</p>
+                        <button class="like-btn" onclick="likeButton(this)">
+                            <i class="far fa-heart"></i> <span class="like-count">0</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Интересный факт -->
+            <div class="fact-block">
+                <i class="fas fa-lightbulb"></i>
+                <h3>Знаете ли вы?</h3>
+                <p>Пушкин оставил более 1500 рисунков на полях своих рукописей!</p>
+            </div>
+        </main>
+        
+        <!-- ========== ПОДВАЛ ========== -->
+        <footer class="flex-footer">
+            <div class="footer-column">
+                <h4><i class="fas fa-feather-alt"></i> О проекте</h4>
+                <p>Учебный сайт об А.С. Пушкине.</p>
+            </div>
+            <div class="footer-column">
+                <h4><i class="fas fa-user-graduate"></i> Автор</h4>
+                <p>Горюнов В.А., студент 1 курса</p>
+            </div>
+            <div class="footer-column">
+                <h4><i class="fas fa-link"></i> Навигация</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4><i class="fas fa-heart"></i> Лайков</h4>
+                <p>Всего: <span id="footer-likes">0</span></p>
+            </div>
+        </footer>
+        
+        <div class="copyright">
+            <p>© Горюнов В.А., 2026 | Галерея</p>
+        </div>
+    </div>
+    
+    <button id="scrollTop" onclick="scrollToTop()"><i class="fas fa-arrow-up"></i></button>
+    
+    <script src="script.js"></script>
+</body>
+</html>
